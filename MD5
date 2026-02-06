@@ -1,0 +1,13 @@
+0e7effebc26edc062d9b047ec9eef6a6 *DESCRIPTION
+bb9e3b17a5c2771ca2fd209449eb8e7f *LICENSE
+adabfdabc9e6f74f4c9ce3bb171034ac *NAMESPACE
+66d8e7898a33760338fb62c84f2131e4 *NEWS.md
+3fae1c9d38624e8fdfea3ba75facc391 *R/filter_inventory.R
+2f65050147f61f3fe85348e6d9c83636 *R/globals.R
+2c2a3882641bc509108fae95bbf804cd *R/read_mort_soa.R
+ec41a51a491d5c30fbff79d9e491a27b *R/table_inventory.R
+438370516f33c818e80697b53f4bd738 *README.md
+f9ccaeac497b3506ab4aa3dd81af1a79 *data/table_inventory.rda
+b3eeef69bb7ea3f2033b1217af163cdd *man/filter_inventory.Rd
+d7f87714b4ee669f9a749e0ec8ce1b96 *man/read_mort_soa.Rd
+bd2df5a4fefcd81dbb01bf428d828bac *man/table_inventory.Rd
